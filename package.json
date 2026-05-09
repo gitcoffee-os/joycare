@@ -1,0 +1,54 @@
+{
+  "name": "joycare",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "悦客 — 温暖·愉悦·用心",
+  "author": "GitCoffee",
+  "license": "Apache-2.0",
+  "keywords": [
+    "joycare",
+    "customer-service",
+    "csbot",
+    "ai",
+    "vue3",
+    "typescript",
+    "ant-design-vue"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.0",
+    "@gitcoffee/account-ui": "^1.0.0",
+    "@gitcoffee/air-engine": "^1.0.0",
+    "@gitcoffee/air-ui": "^1.0.0",
+    "@gitcoffee/api": "^1.0.0",
+    "@gitcoffee/crudbot": "^1.0.0",
+    "@gitcoffee/design-ui": "^1.0.0",
+    "@gitcoffee/formbot": "^1.0.0",
+    "ant-design-vue": "^4.2.0",
+    "dayjs": "^1.11.0",
+    "echarts": "^5.5.0",
+    "pinia": "^3.0.0",
+    "vue": "^3.5.26",
+    "vue-i18n": "^11.2.8",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@iconify-json/ant-design": "^1.2.5",
+    "@unocss/preset-icons": "^66.0.0",
+    "@unocss/preset-uno": "^66.0.0",
+    "@unocss/transformer-directives": "^66.0.0",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "terser": "^5.36.0",
+    "typescript": "^5.9.0",
+    "unocss": "^66.0.0",
+    "vite": "^5.4.0",
+    "vite-plugin-compression": "^0.5.1",
+    "vue-tsc": "^2.2.0"
+  }
+}
